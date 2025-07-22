@@ -53,7 +53,7 @@
       <!-- Product Code -->
       <div class="col-md-6">
         <label class="form-label mb-1  ">Product Code *</label>
-        <input type="text" placeholder="Enter your product code" class="form-control shadow-none border-" required>
+        <input type="text" placeholder="Enter your product code" class="form-control shadow-none" required>
       </div>
 
       <!-- Product Name -->

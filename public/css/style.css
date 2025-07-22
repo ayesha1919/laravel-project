@@ -468,7 +468,12 @@ height: 50px;
 font-size: 18px;
 
 }
-input::placeholder{
+   .product-form textarea{
+      height: 100px;
+      box-shadow: 0px 0px 5px rgba(119, 49, 216, 0.5) !important;
+border: 1px solid rgba(119, 49, 216, 0.4) !important;
+    }
+input::placeholder ,textarea::placeholder{
 color: rgb(170, 170, 170) !important;
 font-weight: 400;
 font-size: 17px;
@@ -612,6 +617,7 @@ margin-top: 60px;
       height: 40px;
       font-size: 14px;
     }
+ 
     .product-form button{
       max-width: 1366px;
       width: 100%;

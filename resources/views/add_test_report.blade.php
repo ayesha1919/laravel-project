@@ -43,63 +43,123 @@
       </div>
       <div class="product-info">
         <h2>Test Management</h2>
-      <p>Manage electrical products and their specifications</p>
+      <p>Manage product testing and results</p>
       </div>
     </div>
-    <!-- Add Product -->
+    <!-- Add Test -->
 <div class="product-form p-2 ">
   <form>
-    <div class="row g-3">
-      <!-- Product Code -->
+    <div class="row g-lg-3 g-2">
       <div class="col-md-6">
-        <label class="form-label ">Product Code *</label>
-        <input type="text" placeholder="Enter your product code" class="form-control shadow-none border-" required>
-      </div>
-
-      <!-- Product Name -->
-      <div class="col-md-6">
-        <label class="form-label">Product Name *</label>
-        <input type="text"  placeholder="Enter your product name"  class="form-control shadow-none border-none" required>
-      </div>
-
-      <!-- Product Type -->
-      <div class="col-md-6">
-        <label class="form-label">Product Type *</label>
+        <label class="form-label mb-1">Product *</label>
         <select class="form-select" required>
-          <option value="Switch Gear">Switch Gear</option>
-          <option value="Fuses">Fuses</option>
-          <option value="Capacitors" selected>Capacitors</option>
-          <option value="Resistors">Resistors</option>
-          <option value="Transformers">Transformers</option>
-          <option value="Circuit Breakers">Circuit Breakers</option>
+          <option value="">Select a product</option>
+          <option value="23Capacitors662521">Capacitors (23Capacitors662521)</option>
+          <option value="11Switch Gear443893">Switch Gear (11Switch Gear443893)</option>
         </select>
       </div>
 
-      <!-- Revision -->
       <div class="col-md-6">
-        <label class="form-label">Revision *</label>
-        <input type="text"  placeholder="Enter your revision name"  class="form-control shadow-none " required>
-      </div>
-
-      <!-- Manufacturing Number -->
-      <div class="col-md-6">
-        <label class="form-label">Manufacturing Number *</label>
-        <input type="text"  placeholder="Enter your manufacturing number"  class="form-control shadow-none border-none" required>
-      </div>
-
-      <!-- Status -->
-      <div class="col-md-6">
-        <label class="form-label">Status</label>
-        <select class="form-select shadow-none">
-          <option value="active">Active</option>
-          <option value="inactive">Inactive</option>
+        <label class="form-label mb-1">Test Type *</label>
+        <select class="form-select" required>
+          <option value="Electrical" selected>Electrical</option>
+          <option value="Mechanical">Mechanical</option>
+          <option value="Thermal">Thermal</option>
+          <option value="Environmental">Environmental</option>
+          <option value="Endurance">Endurance</option>
+          <option value="Safety">Safety</option>
         </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Test Code *</label>
+        <input type="text" class="form-control shadow-none" placeholder="Enter test code" required>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Roll Number</label>
+        <input type="text" class="form-control shadow-none" placeholder="Enter test roll number" readonly value="5801">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Status *</label>
+        <select class="form-select" required>
+          <option value="pending">Pending</option>
+          <option value="in-progress">In-progress</option>
+          <option value="completed">Completed</option>
+          <option value="failed">Failed</option>
+          <option value="retest">Retest</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Result *</label>
+        <select class="form-select" required>
+          <option value="Pass">Pass</option>
+          <option value="Fail">Fail</option>
+          <option value="CPRI">CPRI</option>
+          <option value="Remanufacture">Remanufacture</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Tester Name *</label>
+        <input type="text" class="form-control shadow-none" placeholder="Enter your name" required>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Test Date *</label>
+        <input type="date" class="form-control shadow-none" required value="2025-07-22">
+      </div>
+
+      <div class="col-12">
+        <label class="form-label mb-1">Test Criteria *</label>
+        <textarea class="form-control shadow-none" rows="3" required placeholder="Describe the testing criteria, standards used, and testing conditions..."></textarea>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Testing Conditions</label>
+        <textarea class="form-control shadow-none" rows="2" placeholder="Environmental conditions during testing..."></textarea>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Equipment Used</label>
+        <textarea class="form-control shadow-none" rows="2" placeholder="Testing equipment and instruments used..."></textarea>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Temperature (°C)</label>
+        <input type="number" class="form-control shadow-none" placeholder="Testing temperature">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label mb-1">Humidity (%)</label>
+        <input type="number" class="form-control shadow-none" placeholder="Testing humidity">
+      </div>
+
+      <div class="col-12">
+        <label class="form-label mb-1">Expected Output</label>
+        <textarea class="form-control shadow-none" rows="3" placeholder="Describe the expected test results and acceptance criteria..."></textarea>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label mb-1">Actual Output</label>
+        <textarea class="form-control shadow-none" rows="3" placeholder="Describe the actual test results observed and measurements taken..."></textarea>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label mb-1">Remarks</label>
+        <textarea class="form-control shadow-none" rows="3" placeholder="Additional remarks about the test, observations, and any issues encountered..."></textarea>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label mb-1">Suggestions</label>
+        <textarea class="form-control shadow-none" rows="3" placeholder="Suggestions for improvement, corrective actions, or next steps for failed tests..."></textarea>
       </div>
     </div>
 
-    <!-- Buttons -->
-    <div class="d-flex justify-content-end gap-2 mt-4">
-      <button type="submit" >Add Product</button>
+ <div class="d-flex justify-content-end  mt-4 w-100">
+      <button type="submit" >Add Test</button>
     </div>
   </form>
 </div>
