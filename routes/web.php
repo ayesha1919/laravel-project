@@ -13,11 +13,16 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
+Route::get('/dashboard', function () {
+    return view('dashboard');
+});
+
+Route::get('/addProduct', function () {
+    return view('add_product');
+});
+
+Route::get('/addTestReport', function () {
+    return view('add_test_report');
 });
 
 
-Route::get('/home', function () {
-    return view('home');
-});
