@@ -8,19 +8,24 @@ use Illuminate\Database\Eloquent\Model;
 class Test extends Model
 {
     use HasFactory;
-
     protected $fillable = [
         'product_id',
-        'product_code',
-        'product_revision',
-        'manufacturing_number',
         'testing_id',
-        'testing_code',
-        'testing_roll_number',
         'type_of_testing',
-        'date_of_testing',
         'status',
+        'cpri_status',
+
         'remarks',
-        'tester_name',
+        'tested_by',
     ];
+public function tester()
+{
+    return $this->belongsTo(Tester::class, 'tested_by');
+}
+
+    // Relationship with Product
+    public function product()
+    {
+        return $this->belongsTo(Product::class);
+    }
 }
